@@ -1,0 +1,8 @@
+{
+  "name": "CHAIN REACTION",
+  "description": "Classic 2-player online multiplayer strategy game on a 9x6 grid with real-time chain reaction synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
